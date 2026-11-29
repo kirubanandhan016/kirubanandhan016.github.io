@@ -26,6 +26,8 @@ Premium, responsive developer portfolio built with semantic HTML, CSS and vanill
 | [InventoryX API](https://github.com/kirubanandhan016/inventoryx-fastapi) | FastAPI inventory and order workflows, JWT authentication, SQLAlchemy, Alembic, SQLite/PostgreSQL configuration, Pytest and CI |
 | [Job Portal API](https://github.com/kirubanandhan016/job-portal-api) | Job-seeker and employer workflows, job search, applications, role/ownership checks, PostgreSQL, Argon2, JWT and Pytest |
 | [TaskFlow API](https://github.com/kirubanandhan016/taskflow-api) | JWT-protected task CRUD, per-user resource isolation, SQLAlchemy, Pydantic, SQLite/PostgreSQL configuration and Pytest |
+| [Enterprise Employee Management System](https://github.com/kirubanandhan016/Enterprise-Employee-Management-System) | Admin/HR/employee RBAC, HR workflows, PostgreSQL, SQLAlchemy, Alembic, Redis, Celery and Pytest |
+| [E-Commerce SQL Analytics](https://github.com/kirubanandhan016/ecommerce-sql-project) | Relational schema, constraints, indexes, analytical SQL and automated SQLite regression checks |
 
 Supporting work includes [Student Performance Analysis](https://github.com/kirubanandhan016/student-performance-analysis-sql), [Student Management API](https://github.com/kirubanandhan016/Student-Management-API) and [NeetCode Submissions](https://github.com/kirubanandhan016/neetcode-submissions).
 
