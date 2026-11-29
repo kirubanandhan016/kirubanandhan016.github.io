@@ -26,8 +26,10 @@ Premium, responsive developer portfolio built with semantic HTML, CSS and vanill
 | [InventoryX API](https://github.com/kirubanandhan016/inventoryx-fastapi) | FastAPI inventory and order workflows, JWT authentication, SQLAlchemy, Alembic, SQLite/PostgreSQL configuration, Pytest and CI |
 | [Job Portal API](https://github.com/kirubanandhan016/job-portal-api) | Job-seeker and employer workflows, job search, applications, role/ownership checks, PostgreSQL, Argon2, JWT and Pytest |
 | [TaskFlow API](https://github.com/kirubanandhan016/taskflow-api) | JWT-protected task CRUD, per-user resource isolation, SQLAlchemy, Pydantic, SQLite/PostgreSQL configuration and Pytest |
+| [Enterprise Employee Management System](https://github.com/kirubanandhan016/Enterprise-Employee-Management-System) | Admin/HR/employee RBAC, HR workflows, PostgreSQL, SQLAlchemy, Alembic, Redis, Celery and Pytest |
+| [E-Commerce SQL Analytics](https://github.com/kirubanandhan016/ecommerce-sql-project) | Relational schema, constraints, indexes, analytical SQL and automated SQLite regression checks |
 
-Supporting work includes [E-Commerce SQL Analytics](https://github.com/kirubanandhan016/ecommerce-sql-project), [Student Performance Analysis](https://github.com/kirubanandhan016/student-performance-analysis-sql) and [NeetCode Submissions](https://github.com/kirubanandhan016/neetcode-submissions).
+Supporting work includes [Student Performance Analysis](https://github.com/kirubanandhan016/student-performance-analysis-sql), [Student Management API](https://github.com/kirubanandhan016/Student-Management-API) and [NeetCode Submissions](https://github.com/kirubanandhan016/neetcode-submissions).
 
 **LeadPilot** is listed as the current project without a repository link or unverified feature claims.
 
@@ -72,8 +74,8 @@ The repository is configured for GitHub Pages at https://kirubanandhan016.github
 
 - Project feature descriptions are based on the public repository documentation.
 - InventoryX tests use isolated SQLite fixtures; CI applies migrations to PostgreSQL 16. Full concurrent PostgreSQL API integration coverage remains future work.
-- Job Portal tests use SQLite route-handler sessions; its PostgreSQL CI step is a schema/connectivity smoke check. Alembic migrations are not currently implemented.
-- TaskFlow defaults to SQLite and supports PostgreSQL configuration. Several hardening features remain future work as documented in its README.
+- Job Portal includes an initial Alembic migration and PostgreSQL 16 migration verification in CI. Its route-level tests currently use SQLite sessions; full PostgreSQL-backed application workflow tests remain future work.
+- TaskFlow defaults to SQLite, supports PostgreSQL configuration, runs in a non-root Docker container, and tests SQLite foreign-key/cascade behavior. Full PostgreSQL workflow tests and operational hardening remain future work.
 - No live demo is linked because no verified public deployment URL was found for the featured APIs.
 - LeadPilot remains in development and is not linked to an unpublished repository.
 - GitHub activity is linked to the live GitHub profile rather than represented with fabricated contribution counts.
