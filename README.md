@@ -1,82 +1,75 @@
 # Kirubanandhan V — Python Backend Developer Portfolio
 
-Premium, responsive developer portfolio built with semantic HTML, CSS and vanilla JavaScript for GitHub Pages.
+Job-ready portfolio built with **React**, **Tailwind CSS**, **Vite**, and **Lucide Icons**, highlighting real Python/FastAPI backend projects, PostgreSQL architecture, automated Pytest suites, and Render deployments.
 
-- **Live portfolio:** https://kirubanandhan016.github.io/
-- **GitHub profile:** https://github.com/kirubanandhan016
-- **LinkedIn:** https://www.linkedin.com/in/kirubanandhan-v-98bb83443/
+- **Author:** Kirubanandhan V
+- **Role:** Entry-Level Python Backend Developer
+- **Location:** Tamil Nadu, India
 - **Email:** kirubanandhan016@gmail.com
-- **Résumé:** [resume.pdf](resume.pdf)
+- **GitHub:** https://github.com/kirubanandhan016
+- **LinkedIn:** https://linkedin.com/in/kirubanandhan-v-98bb83443
 
-## Portfolio structure
+## Featured Projects (Verified Against GitHub Repositories)
 
-- **Home:** backend-focused introduction, location, direct links and a developer terminal visual.
-- **About:** project-led backend development summary.
-- **Skills:** technologies grouped by actual project and workflow evidence; no proficiency percentages.
-- **Projects:** LeadPilot (in development), plus InventoryX, Job Portal API and TaskFlow with repository links and implementation details.
-- **GitHub:** public profile counts and featured repository metadata are fetched from the unauthenticated GitHub REST API when available. Static verified links remain as a fallback.
-- **Experience:** Embedded Trainee experience.
-- **Education:** B.E. Electronics and Communication Engineering, IFET College of Engineering, Anna University.
-- **Contact:** validated contact form that opens a pre-filled email draft in the visitor's email application.
+1. **Enterprise Employee Management System (EEMS)**
+   - Repository: https://github.com/kirubanandhan016/Enterprise-Employee-Management-System
+   - Stack: Python 3.12, FastAPI, SQLAlchemy 2.0 (Async), PostgreSQL 16, Alembic, Redis, Celery, PyJWT, bcrypt, Pytest
+   - Status: Render Blueprint (`render.yaml`) & Docker `$PORT` config prepared locally in `../render-ready-backends/Enterprise-Employee-Management-System/`
 
-## Featured backend projects
+2. **InventoryX – Inventory & Order Management API**
+   - Repository: https://github.com/kirubanandhan016/inventory-management-api
+   - Live API: https://inventoryx-api-zzck.onrender.com
+   - Swagger UI: https://inventoryx-api-zzck.onrender.com/docs
+   - Health Check: https://inventoryx-api-zzck.onrender.com/health (`HTTP 200 {"status":"ok"}`)
 
-| Project | Verified implementation focus |
-|---|---|
-| [InventoryX API](https://github.com/kirubanandhan016/inventoryx-fastapi) | FastAPI inventory and order workflows, JWT authentication, SQLAlchemy, Alembic, SQLite/PostgreSQL configuration, Pytest and CI |
-| [Job Portal API](https://github.com/kirubanandhan016/job-portal-api) | Job-seeker and employer workflows, job search, applications, role/ownership checks, PostgreSQL, Argon2, JWT and Pytest |
-| [TaskFlow API](https://github.com/kirubanandhan016/taskflow-api) | JWT-protected task CRUD, per-user resource isolation, SQLAlchemy, Pydantic, SQLite/PostgreSQL configuration and Pytest |
-| [Enterprise Employee Management System](https://github.com/kirubanandhan016/Enterprise-Employee-Management-System) | Admin/HR/employee RBAC, HR workflows, PostgreSQL, SQLAlchemy, Alembic, Redis, Celery and Pytest |
-| [E-Commerce SQL Analytics](https://github.com/kirubanandhan016/ecommerce-sql-project) | Relational schema, constraints, indexes, analytical SQL and automated SQLite regression checks |
+3. **Job Portal Backend**
+   - Repository: https://github.com/kirubanandhan016/job-portal-backend
+   - Stack: Python, FastAPI, PostgreSQL, SQLAlchemy 2.0, Alembic, Argon2, JWT, Pytest
+   - Status: Render Blueprint (`render.yaml`) & Docker `$PORT` config prepared locally in `../render-ready-backends/job-portal-backend/`
 
-Supporting work includes [Student Performance Analysis](https://github.com/kirubanandhan016/student-performance-analysis-sql), [Student Management API](https://github.com/kirubanandhan016/Student-Management-API) and [NeetCode Submissions](https://github.com/kirubanandhan016/neetcode-submissions).
+4. **TaskFlow API** *(Supporting Live Project)*
+   - Repository: https://github.com/kirubanandhan016/taskflow-api
+   - Live API: https://taskflow-api-e179.onrender.com
+   - Swagger UI: https://taskflow-api-e179.onrender.com/docs
+   - Health Check: https://taskflow-api-e179.onrender.com/health (`HTTP 200 {"status":"ok"}`)
 
-**LeadPilot** is listed as the current project without a repository link or unverified feature claims.
+## Architecture
 
-## Design system
-
-- **Background:** `#0B1120`
-- **Secondary background:** `#111C30`
-- **Cards:** `#162238`
-- **Primary blue:** `#3B82F6`
-- **Blue hover:** `#60A5FA`
-- **Main text:** `#F8FAFC`
-- **Secondary text:** `#94A3B8`
-- **Borders:** `#263449`
-- **Headings:** Space Grotesk
-- **Body:** Inter
-- **Code labels:** JetBrains Mono
-
-## Technology and implementation
-
-- Semantic HTML5, responsive CSS and vanilla JavaScript.
-- Mobile navigation, active section tracking and reduced-motion support.
-- Project detail dialogs with architecture, implementation and test-scope notes.
-- Public GitHub REST API requests without personal access tokens or frontend secrets.
-- Contact form uses native browser validation and a `mailto:` draft. It does not claim to deliver or store messages through a backend.
-- No client-side framework or animation dependency is required.
-
-## Run locally
-
-From the repository root:
-
-```bash
-python -m http.server 8000
+```text
+User ─▶ React + Tailwind Frontend (Vercel / Render Static Site / GitHub Pages)
+             │
+             ▼ HTTPS / REST + CORS
+     FastAPI Backend (Render Web Service + Docker + $PORT)
+             │
+             ▼ SQLAlchemy 2.0 + Alembic Migrations
+     Render PostgreSQL Database
 ```
 
-Open http://localhost:8000.
+## Local Development
 
-## GitHub Pages
+```bash
+npm install
+npm run dev
+```
 
-The repository is configured for GitHub Pages at https://kirubanandhan016.github.io/. Keep `index.html`, `style.css`, `script.js`, `resume.pdf` and the `assets/` directory in the repository root.
+## Production Build (Static Site)
 
-## Accuracy notes
+```bash
+npm run build
+```
 
-- Project feature descriptions are based on the public repository documentation.
-- InventoryX tests use isolated SQLite fixtures; CI applies migrations to PostgreSQL 16. Full concurrent PostgreSQL API integration coverage remains future work.
-- Job Portal includes an initial Alembic migration and PostgreSQL 16 migration verification in CI. Its route-level tests currently use SQLite sessions; full PostgreSQL-backed application workflow tests remain future work.
-- TaskFlow defaults to SQLite, supports PostgreSQL configuration, runs in a non-root Docker container, and tests SQLite foreign-key/cascade behavior. Full PostgreSQL workflow tests and operational hardening remain future work.
-- No live demo is linked because no verified public deployment URL was found for the featured APIs.
-- LeadPilot remains in development and is not linked to an unpublished repository.
-- GitHub activity is linked to the live GitHub profile rather than represented with fabricated contribution counts.
-- Resume PDF is linked from the repository root; keep its contents synchronized with the experience and education displayed here.
+Output is generated in `dist/` and can be deployed directly to **Vercel**, **Render Static Sites**, or **GitHub Pages**.
+
+## Deploy Frontend to Vercel
+
+1. Push `portfolio-react/` to a GitHub repository (or set Root Directory to `portfolio-react`).
+2. Import the repository in [Vercel](https://vercel.com/).
+3. Framework Preset: **Vite** | Build Command: `npm run build` | Output Directory: `dist`.
+4. Deploy — no backend or environment variables required.
+
+## Deploy Frontend to Render Static Site
+
+1. Push `portfolio-react/` to GitHub.
+2. In Render Dashboard, select **New → Static Site** and connect the repository.
+3. Build Command: `npm install && npm run build` | Publish Directory: `dist`.
+4. Deploy.
