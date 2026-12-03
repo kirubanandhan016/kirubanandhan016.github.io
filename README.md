@@ -1,75 +1,90 @@
 # Kirubanandhan V — Python Backend Developer Portfolio
 
-Job-ready portfolio built with **React**, **Tailwind CSS**, **Vite**, and **Lucide Icons**, highlighting real Python/FastAPI backend projects, PostgreSQL architecture, automated Pytest suites, and Render deployments.
+A portfolio of backend projects built with Python and FastAPI, with a focus on REST API design, relational databases, authentication, automated testing, and containerized development.
 
-- **Author:** Kirubanandhan V
-- **Role:** Entry-Level Python Backend Developer
-- **Location:** Tamil Nadu, India
-- **Email:** kirubanandhan016@gmail.com
-- **GitHub:** https://github.com/kirubanandhan016
-- **LinkedIn:** https://linkedin.com/in/kirubanandhan-v-98bb83443
+**Role target:** Entry-Level Python Backend Developer · Junior Python Developer · FastAPI Developer  
+**Location preference:** India (Bengaluru / Chennai)  
+**Email:** [kirubanandhan016@gmail.com](mailto:kirubanandhan016@gmail.com)  
+**GitHub:** [github.com/kirubanandhan016](https://github.com/kirubanandhan016)  
+**LinkedIn:** [linkedin.com/in/kirubanandhan-v-98bb83443](https://www.linkedin.com/in/kirubanandhan-v-98bb83443)
 
-## Featured Projects (Verified Against GitHub Repositories)
+## Featured projects
 
-1. **Enterprise Employee Management System (EEMS)**
-   - Repository: https://github.com/kirubanandhan016/Enterprise-Employee-Management-System
-   - Stack: Python 3.12, FastAPI, SQLAlchemy 2.0 (Async), PostgreSQL 16, Alembic, Redis, Celery, PyJWT, bcrypt, Pytest
-   - Status: Render Blueprint (`render.yaml`) & Docker `$PORT` config prepared locally in `../render-ready-backends/Enterprise-Employee-Management-System/`
+### 1. Enterprise Employee Management System
+[Repository](https://github.com/kirubanandhan016/Enterprise-Employee-Management-System)
 
-2. **InventoryX – Inventory & Order Management API**
-   - Repository: https://github.com/kirubanandhan016/inventory-management-api
-   - Live API: https://inventoryx-api-zzck.onrender.com
-   - Swagger UI: https://inventoryx-api-zzck.onrender.com/docs
-   - Health Check: https://inventoryx-api-zzck.onrender.com/health (`HTTP 200 {"status":"ok"}`)
+A modular FastAPI backend covering employee, department, attendance, leave, payroll, performance, notifications, reporting, and audit workflows.
 
-3. **Job Portal Backend**
-   - Repository: https://github.com/kirubanandhan016/job-portal-backend
-   - Stack: Python, FastAPI, PostgreSQL, SQLAlchemy 2.0, Alembic, Argon2, JWT, Pytest
-   - Status: Render Blueprint (`render.yaml`) & Docker `$PORT` config prepared locally in `../render-ready-backends/job-portal-backend/`
+**Stack:** Python 3.12 · FastAPI · PostgreSQL · SQLAlchemy · Alembic · Redis · Celery · Pytest · Docker · GitHub Actions
 
-4. **TaskFlow API** *(Supporting Live Project)*
-   - Repository: https://github.com/kirubanandhan016/taskflow-api
-   - Live API: https://taskflow-api-e179.onrender.com
-   - Swagger UI: https://taskflow-api-e179.onrender.com/docs
-   - Health Check: https://taskflow-api-e179.onrender.com/health (`HTTP 200 {"status":"ok"}`)
+- JWT authentication, refresh-token rotation, and role-based permissions.
+- Database migrations, automated tests, and Docker Compose development.
+- Deployment runbooks for [Render](https://github.com/kirubanandhan016/Enterprise-Employee-Management-System/blob/main/deploy/render/README.md), [Railway](https://github.com/kirubanandhan016/Enterprise-Employee-Management-System/blob/main/deploy/railway/README.md), and AWS.
 
-## Architecture
+**Deployment status:** Deployment instructions are documented; no live EEMS URL is claimed.
 
-```text
-User ─▶ React + Tailwind Frontend (Vercel / Render Static Site / GitHub Pages)
-             │
-             ▼ HTTPS / REST + CORS
-     FastAPI Backend (Render Web Service + Docker + $PORT)
-             │
-             ▼ SQLAlchemy 2.0 + Alembic Migrations
-     Render PostgreSQL Database
-```
+### 2. InventoryX — Inventory & Order Management API
+[Repository](https://github.com/kirubanandhan016/inventory-management-api)
 
-## Local Development
+A REST API for product and category management, stock adjustments, order placement/cancellation, and inventory transaction history.
 
-```bash
-npm install
-npm run dev
-```
+**Stack:** Python · FastAPI · SQLAlchemy · Alembic · JWT · Pytest
 
-## Production Build (Static Site)
+### 3. Job Portal Backend
+[Repository](https://github.com/kirubanandhan016/job-portal-backend)
 
-```bash
-npm run build
-```
+A recruitment backend supporting job listings, job-seeker accounts, employer-owned listings, and applications, with role and ownership checks.
 
-Output is generated in `dist/` and can be deployed directly to **Vercel**, **Render Static Sites**, or **GitHub Pages**.
+**Stack:** Python · FastAPI · PostgreSQL · SQLAlchemy · Alembic · JWT · Pytest
 
-## Deploy Frontend to Vercel
+### 4. TaskFlow API
+[Repository](https://github.com/kirubanandhan016/taskflow-api)
 
-1. Push `portfolio-react/` to a GitHub repository (or set Root Directory to `portfolio-react`).
-2. Import the repository in [Vercel](https://vercel.com/).
-3. Framework Preset: **Vite** | Build Command: `npm run build` | Output Directory: `dist`.
-4. Deploy — no backend or environment variables required.
+A task-management API demonstrating registration, JWT authentication, task CRUD operations, and user-level resource isolation.
 
-## Deploy Frontend to Render Static Site
+**Stack:** Python · FastAPI · SQLAlchemy · SQLite/PostgreSQL · JWT · Pytest · Docker
 
-1. Push `portfolio-react/` to GitHub.
-2. In Render Dashboard, select **New → Static Site** and connect the repository.
-3. Build Command: `npm install && npm run build` | Publish Directory: `dist`.
-4. Deploy.
+### Additional projects
+
+- [Student Management API](https://github.com/kirubanandhan016/Student-Management-API) — introductory FastAPI API using in-memory sample records, filtering, and academic summaries.
+- [Address Book Management System](https://github.com/kirubanandhan016/address-book-management-system) — C programming project.
+- [Bank Management System with Loan Facility](https://github.com/kirubanandhan016/Bank-Management-System-with-Loan-Facility) — academic project.
+- [Student Performance Analysis SQL](https://github.com/kirubanandhan016/student-performance-analysis-sql) — SQL analysis project.
+
+## Technical skills
+
+| Area | Technologies |
+|---|---|
+| Programming | Python, SQL |
+| Backend | FastAPI, REST APIs, Pydantic, Uvicorn |
+| Databases | PostgreSQL, MySQL, SQLite |
+| ORM & migrations | SQLAlchemy, Alembic |
+| Authentication | JWT, password hashing, role-based access control |
+| Testing | Pytest, HTTPX |
+| Tools & delivery | Git, GitHub, GitHub Actions, Docker, Docker Compose, Postman |
+| Deployment platforms | Render, Railway; AWS infrastructure documentation |
+
+## Engineering practices demonstrated
+
+- Modular API organization and request validation.
+- Authentication, authorization, and resource ownership checks.
+- Relational data modelling and versioned database migrations.
+- Automated tests and CI workflows.
+- Environment-based configuration and secret handling.
+- Containerized local development and deployment documentation.
+
+## Run a project locally
+
+Each repository has its own README with exact setup instructions. Start with the [Enterprise Employee Management System](https://github.com/kirubanandhan016/Enterprise-Employee-Management-System#readme) or [InventoryX](https://github.com/kirubanandhan016/inventory-management-api#readme).
+
+## Contact
+
+I'm open to entry-level backend development opportunities and internships where I can contribute to Python APIs and continue growing as a backend engineer.
+
+- **Email:** [kirubanandhan016@gmail.com](mailto:kirubanandhan016@gmail.com)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/kirubanandhan-v-98bb83443/)
+- **GitHub:** [Explore my repositories](https://github.com/kirubanandhan016)
+
+---
+
+*Project descriptions are limited to documented repository functionality. Deployment links are added only after their live status has been verified.*
